@@ -1,0 +1,4 @@
+A diferença entre tempo de execução entre concorrente e sequencial é de, aproximadamente, 21 segundos (testado apenas em go).
+A solução proposta pode causar deadlock e starvation. Em específico, quando um filósofo espera por um ou dois garfo(s) para
+comer. Uma solução seria a implementação de um semáforo forte, de forma que os filósofos que estão esperando por mais tempo
+tenham prioridade para pegar os garfos.
